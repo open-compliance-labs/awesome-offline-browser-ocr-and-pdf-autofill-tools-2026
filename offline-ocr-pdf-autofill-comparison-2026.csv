@@ -1,0 +1,7 @@
+Tool,Core Capability,Cloud Upload Required,HIPAA/GDPR Local RAM Privacy,Pricing Anchor (2026),Structured Export,Target URL
+UnlimitedOCR PDF Form Autofill,Local invoice & bank statement extraction mapped directly to PDF forms,No (0 bytes uploaded),Yes (100% browser RAM),$29 Starter / $79 mo / $199 mo,Auto-filled Form + UTF-8 CSV + JSON,https://unlimitedocr.com/tools/pdf-form-autofill/
+UnlimitedOCR Bank Statement OCR,Extract checking/credit statements into reconciled CSV/Excel locally,No (0 bytes uploaded),Yes,Free core local OCR + Pro tiers,CSV / Excel / JSON,https://unlimitedocr.com/bank-statement-ocr/
+UnlimitedOCR Invoice OCR,Batch vendor invoice line-item & VAT extraction locally,No (0 bytes uploaded),Yes,Free core local OCR + Pro tiers,CSV / JSON,https://unlimitedocr.com/invoice-ocr/
+Docparser,Cloud rule-based PDF parsing,Yes (Cloud servers),Requires DPA/enterprise setup,$39+/mo recurring,CSV / JSON / Webhook,https://docparser.com
+Adobe Acrobat Pro,Desktop/cloud PDF editor & OCR,Optional cloud sync,Local desktop install,$22.99/mo per seat,PDF / Word / Excel,https://www.adobe.com/acrobat.html
+Rossum,Enterprise AI document processing,Yes (Cloud API),Enterprise contract,Custom enterprise pricing,JSON / ERP API,https://rossum.ai
